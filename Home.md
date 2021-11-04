@@ -6,7 +6,7 @@
 
 <p align="center">
     📷
-</p
+</p>
  <p align="center">
   <img width="500" height="270" src="https://cybersecuritynews.co.uk/wp-content/uploads/2015/01/how-does-DHCP-work.png">
 </p>
