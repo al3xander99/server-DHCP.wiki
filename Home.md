@@ -1,4 +1,4 @@
-Welcome to the DHCP Server's wiki! ^ _ ^
+# Welcome to the DHCP Server's wiki! ^ _ ^
 
 ! DHCP stands for Dynamic Host Configuration Protocol !
 
@@ -14,3 +14,19 @@ Welcome to the DHCP Server's wiki! ^ _ ^
 * DHCP can be implemented on networks ranging in size from residential networks to large campus networks and regional ISP networks. Many routers and residential gateways have DHCP server capability. Most residential network routers receive a unique IP address within the ISP network. Within a local network, a DHCP server assigns a local IP address to each device.
 
 * DHCP services exist for networks running Internet Protocol version 4 (IPv4), as well as version 6 (IPv6). The IPv6 version of the DHCP protocol is commonly called DHCPv6.
+
+## Components of DHCP
+
+-> DHCP Server: It is typically a server or a router that holds the network configuration information.
+
+-> DHCP Client: It is the endpoint that gets the configuration information from the server like any computer or mobile.
+
+-> DHCP Relay Agent: If you have only one DHCP Server for multiple LAN’s then the DHCP relay agent present in every network will forward the DHCP request to the servers. This because the DHCP packets cannot travel across the router. Hence, the relay agent is required so that DHCP servers can handle the request from all the networks.
+
+-> IP address pool: It contains the list of IP address which are available for assignment to the client.
+
+-> Subnet Mask: It tells the host that in which network it is currently present.
+
+-> Lease Time: It is the amount of time for which the IP address is available to the client. After this time the client must renew the IP address.
+
+-> Gateway Address: The gateway address lets the host know where the gateway is to connect to the internet.
