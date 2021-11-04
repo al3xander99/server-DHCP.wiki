@@ -30,3 +30,16 @@
 6. **Lease Time** - It is the amount of time for which the IP address is available to the client. After this time the client must renew the IP address.
 
 7. **Gateway Address** - The gateway address lets the host know where the gateway is to connect to the internet.
+
+## Operations
+
+* The DHCP employs a connectionless service model, using the User Datagram Protocol (UDP). It is implemented with two UDP port numbers for its operations which are the same as for the bootstrap protocol (BOOTP). UDP port number 67 is the destination port of a server, and UDP port number 68 is used by the client.
+
+* DHCP operations fall into four phases: server discovery, IP lease offer, IP lease request, and IP lease acknowledgement. These stages are often abbreviated as DORA for [D]iscovery, [O]ffer, [R]equest, and [A]cknowledgement.
+
+* The DHCP operation begins with clients broadcasting a request. If the client and server are on different subnets, a DHCP Helper or DHCP Relay Agent may be used. Clients requesting renewal of an existing lease may communicate directly via UDP unicast, since the client already has an established IP address at that point. Additionally, there is a BROADCAST flag (1 bit in 2 byte flags field, where all other bits are reserved and so are set to 0) the client can use to indicate in which way (broadcast or unicast) it can receive the DHCPOFFER: 0x8000 for broadcast, 0x0000 for unicast. Usually, the DHCPOFFER is sent through unicast. For those hosts which cannot accept unicast packets before IP addresses are configured, this flag can be used to work around this issue.
+
+<p align="center">
+  <img width="500" height="270" src="https://upload.wikimedia.org/wikipedia/commons/e/e4/DHCP_session.svg">
+</p>
+
