@@ -1,4 +1,4 @@
-# 😳 Welcome to the DHCP Server's wiki! 😳 
+# ![](https://media.discordapp.net/attachments/663015436148932648/894701390847422544/rock.gif) Welcome to the DHCP Server's wiki! ![](https://media.discordapp.net/attachments/663015436148932648/894701390847422544/rock.gif)
 
 :construction: DHCP stands for **D**ynamic **H**ost **C**onfiguration **P**rotocol :construction:	
 
