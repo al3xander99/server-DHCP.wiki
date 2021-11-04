@@ -1,4 +1,4 @@
-# Welcome to the DHCP Server's wiki! ^ _ ^ 
+# 😳 Welcome to the DHCP Server's wiki! ^ _ ^ 😳 
 
 :construction: ! DHCP stands for Dynamic Host Configuration Protocol ! :construction:	
 
