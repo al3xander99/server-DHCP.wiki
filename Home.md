@@ -15,7 +15,7 @@
 
 * DHCP services exist for networks running Internet Protocol version 4 (IPv4), as well as version 6 (IPv6). The IPv6 version of the DHCP protocol is commonly called DHCPv6.
 
-## Components of DHCP 🤠
+## 🤠 Components of DHCP 🤠
 
 1. **DHCP Server** - It is typically a server or a router that holds the network configuration information.
 
@@ -31,7 +31,7 @@
 
 7. **Gateway Address** - The gateway address lets the host know where the gateway is to connect to the internet.
 
-## Operations 🧾
+## 🧾 Operations 🧾
 
 * The DHCP employs a connectionless service model, using the User Datagram Protocol (UDP). It is implemented with two UDP port numbers for its operations which are the same as for the bootstrap protocol (BOOTP). UDP port number 67 is the destination port of a server, and UDP port number 68 is used by the client.
 
