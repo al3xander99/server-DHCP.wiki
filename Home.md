@@ -2,7 +2,7 @@ Welcome to the DHCP Server's wiki! ^ _ ^
 
 ! DHCP stands for Dynamic Host Configuration Protocol !
 
-A DHCP Server is a network server that automatically provides and assigns IP addresses, default gateways and other network parameters to client devices. It relies on the standard protocol known as Dynamic Host Configuration Protocol or DHCP to respond to broadcast queries by clients.
+* A DHCP Server is a network server that automatically provides and assigns IP addresses, default gateways and other network parameters to client devices. It relies on the standard protocol known as Dynamic Host Configuration Protocol or DHCP to respond to broadcast queries by clients.
 
 ![](https://cybersecuritynews.co.uk/wp-content/uploads/2015/01/how-does-DHCP-work.png)
 
