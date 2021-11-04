@@ -17,16 +17,16 @@
 
 ## Components of DHCP
 
--> DHCP Server: It is typically a server or a router that holds the network configuration information.
+1. DHCP Server: It is typically a server or a router that holds the network configuration information.
 
--> DHCP Client: It is the endpoint that gets the configuration information from the server like any computer or mobile.
+2. DHCP Client: It is the endpoint that gets the configuration information from the server like any computer or mobile.
 
--> DHCP Relay Agent: If you have only one DHCP Server for multiple LAN’s then the DHCP relay agent present in every network will forward the DHCP request to the servers. This because the DHCP packets cannot travel across the router. Hence, the relay agent is required so that DHCP servers can handle the request from all the networks.
+3. DHCP Relay Agent: If you have only one DHCP Server for multiple LAN’s then the DHCP relay agent present in every network will forward the DHCP request to the servers. This because the DHCP packets cannot travel across the router. Hence, the relay agent is required so that DHCP servers can handle the request from all the networks.
 
--> IP address pool: It contains the list of IP address which are available for assignment to the client.
+4. IP address pool: It contains the list of IP address which are available for assignment to the client.
 
--> Subnet Mask: It tells the host that in which network it is currently present.
+5. Subnet Mask: It tells the host that in which network it is currently present.
 
--> Lease Time: It is the amount of time for which the IP address is available to the client. After this time the client must renew the IP address.
+6. Lease Time: It is the amount of time for which the IP address is available to the client. After this time the client must renew the IP address.
 
--> Gateway Address: The gateway address lets the host know where the gateway is to connect to the internet.
+7. Gateway Address: The gateway address lets the host know where the gateway is to connect to the internet.
