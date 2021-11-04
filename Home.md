@@ -40,6 +40,6 @@
 * The DHCP operation begins with clients broadcasting a request. If the client and server are on different subnets, a DHCP Helper or DHCP Relay Agent may be used. Clients requesting renewal of an existing lease may communicate directly via UDP unicast, since the client already has an established IP address at that point. Additionally, there is a BROADCAST flag (1 bit in 2 byte flags field, where all other bits are reserved and so are set to 0) the client can use to indicate in which way (broadcast or unicast) it can receive the DHCPOFFER: 0x8000 for broadcast, 0x0000 for unicast. Usually, the DHCPOFFER is sent through unicast. For those hosts which cannot accept unicast packets before IP addresses are configured, this flag can be used to work around this issue.
 
 <p align="center">
-  <img width="500" height="270" src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.computernetworkingnotes.com%2Fccna-study-guide%2Fhow-dhcp-works-explained-with-examples.html&psig=AOvVaw3Y8JZ0NTxtGpzTOWXJRMlY&ust=1636145485963000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIjGmYbL__MCFQAAAAAdAAAAABA6">
+  <img width="500" height="270" src="https://www.computernetworkingnotes.org/images/cisco/ccna-study-guide/csg68-01-how-dhcp-works.png">
 </p>
 
