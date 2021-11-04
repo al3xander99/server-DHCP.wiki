@@ -15,7 +15,7 @@
 
 * DHCP services exist for networks running Internet Protocol version 4 (IPv4), as well as version 6 (IPv6). The IPv6 version of the DHCP protocol is commonly called DHCPv6.
 
-## Components of DHCP :cowboy_hat_face:	
+## Components of DHCP 🤠
 
 1. **DHCP Server** - It is typically a server or a router that holds the network configuration information.
 
