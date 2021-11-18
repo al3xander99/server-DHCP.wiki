@@ -67,4 +67,34 @@ When the DHCP server receives the DHCPREQUEST message from the client, the confi
 The protocol expects the DHCP client to configure its network interface with the negotiated parameters.
 After the client obtains an IP address, it should probe the newly received address (e.g. with ARP Address Resolution Protocol) to prevent address conflicts caused by overlapping address pools of DHCP servers. If this probe finds another computer using that address, the computer should send DHCPDECLINE, broadcast, to the server.
 
+## 🥳 Options 🥳 ##
+
+Supplying DHCP options is a smart way to configure network clients during the early phase of network access deployment. In addition to providing the IP address, the DHCP protocol is able to set a large bunch of options that are very useful for device configuration.
+
+Each option has a name and a numerical identifier to be transported in the protocol frames. DHCP server configuration can handle providing options to all devices asking for an IP address and also bound to a specific client identifier or mac address family.
+
+Any client entering the network can ask for specific DHCP options in addition to its IP address (eg vendor class, hostname or authentication credentials). The list of options requested is generally used to fingerprint the DHCP clients on the network. Finally, DHCP options can be inserted by a relay agent that is forwarding a broadcasted request from the local network to a central DHCP server.
+
+Here is the list of the most common DHCP options exchanged with clients:
+
+* DHCP option 1: subnet mask to be applied on the interface asking for an IP address
+* DHCP option 3: default router or last resort gateway for this interface
+* DHCP option 6: which DNS (Domain Name Server) to include in the IP configuration for name resolution
+* DHCP option 51: lease time for this IP address
+
+Below is the list of other interesting options that can be provided to clients to ease their initial configuration:
+
+* DHCP option 2: time offset in seconds from UTC to be applied on the current time (note: deprecated by RFC4833 – options 100 and 101)
+* DHCP option 4: list of time server as stated in the RFC868 (Time Protocol)
+* DHCP option 12: host name of the client, very useful for IoT and any device without user
+* DHCP option 15: specifies the domain name that client should use as suffix when resolving hostnames via the Domain Name System
+* DHCP option 42: list of the NTP Servers by order of preference, used for time synchronization of the client
+* DHCP option 58 and 59: Renewal Time Value (T1) and Rebinding Time Value (T2)
+* DHCP options 69 and 70: respectively for SMTP and POP3 servers for sending and receiving email. We do see these options often on printers and scanners
+* DHCP option 81: Client Fully Qualified Domain Name – this option allows to perform automatic update of the DNS records associated to the client, mainly the A and PTR. In the option we can specify whether the client or the server will update the records and the FQDN associated to the client
+* DHCP option 100: time zone POSIX string as in IEEE 1003.1
+* DHCP option 101: time zone as a string like in the TZ database (eg: Europe/Paris)
+* DHCP option 119: DNS domain search list that will be used to perform DNS requests based on short name using the suffixes provided in this list
+* DHCP option 121: classless static route table composed of multiple network and subnet mask, this option replaces the original one numbered 33
+
 
